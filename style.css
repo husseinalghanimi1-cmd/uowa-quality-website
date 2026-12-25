@@ -266,3 +266,6 @@ footer{border:0;background:var(--navy)}footer .band{padding-block:52px}footer a{
 
 .one1 .goals,.one1>div{max-width:none}.one1>div{background:#fff;border-radius:28px;padding:28px 30px}.cert{display:block;margin-bottom:14px}.cert img{width:100%;border-radius:6px;box-shadow:0 12px 24px -14px #263240a6;transition:transform .25s}.cert:hover img{transform:translateY(-6px)}.copy{padding:0 var(--gut) 34px;max-width:none;font-size:15px;color:#cfd6df}.emblems{padding-top:16px}
 @media print{header,.f-bar,.acts,.chips,.filters,.tl,#top,.more,.castbar,dialog{display:none!important}body{background:#fff;font-size:12pt}.slide:not(.on){display:none}.band,.sec{padding-block:12px}li,tr,section>div{break-inside:avoid}.world3,footer{background:#fff;color:#000}.world3 *,footer *{color:#000!important}}
+
+.iru-uni.one{grid-template-columns:minmax(0,1fr)}.steps3 .st{border-radius:24px;padding:20px;background:#fff;display:flex;flex-direction:column;height:var(--h);line-height:1.45}.steps3 .st.on{background:var(--navy);color:#fff}.steps3 .st.on b{color:var(--gold)}
+@media(max-width:700px){.steps3 .st{padding:14px 12px 12px;border-radius:18px}}
